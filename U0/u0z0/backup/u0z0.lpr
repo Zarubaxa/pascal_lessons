@@ -1,4 +1,4 @@
 begin
-  writeln('hello world!');
-  readln();
+ write('Привет');
+ write('Мир');
 end.
